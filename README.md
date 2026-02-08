@@ -179,7 +179,7 @@ Edit `config.py` to customize:
 | `JIRA_API_TOKEN` | For Jira | Jira API token |
 | `JIRA_STORY_POINTS_FIELD` | Optional | Custom field ID for story points (auto-discovered if not set) |
 
-**Note:** All credentials are read from environment variables — no API keys are stored in the codebase.
+
 
 ## License
 
