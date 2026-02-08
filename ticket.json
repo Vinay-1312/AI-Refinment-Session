@@ -1,0 +1,6 @@
+{
+    "id": "PROJ-789",
+    "title": "Migrate payment processing from Stripe to multi-provider architecture",
+    "description": "Replace our Stripe-only payment system with an abstraction layer supporting multiple payment providers (Stripe, PayPal, Adyen). Must migrate existing customer payment methods without requiring re-entry. Support automatic failover if primary provider is down. Implement smart routing to optimize transaction fees based on payment type and region.",
+    "acceptance_criteria": "1. Zero downtime during migration\n2. Existing subscriptions continue without interruption\n3. Support credit cards, PayPal, Apple Pay, Google Pay\n4. Automatic retry with alternate provider on failure\n5. PCI DSS compliance maintained\n6. Transaction fee optimization saves minimum 15%\n7. Full audit trail of all payment events"
+}
